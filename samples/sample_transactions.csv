@@ -1,0 +1,11 @@
+date,type,category,amount,memo,tags
+2026-12-01,income,allowance,300000,12월 용돈,
+2026-12-02,expense,food,8000,김밥천국 점심,"점심,학교"
+2026-12-02,expense,transport,1500,버스,출근
+2026-12-04,expense,shopping,32000,겨울 장갑,
+2026-12-05,expense,food,12000,친구랑 저녁,"저녁,친구"
+2026-12-07,expense,transport,1500,버스,출근
+2026-12-09,expense,etc,9900,구독료,구독
+2026-12-10,income,salary,150000,주말 알바비,알바
+2026-11-25,expense,food,6500,편의점 도시락,점심
+2026-11-28,expense,rent,250000,11월 월세,고정비

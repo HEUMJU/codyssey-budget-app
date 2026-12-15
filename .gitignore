@@ -1,0 +1,16 @@
+# 개인 가계부 데이터·로그·백업은 저장소에 올리지 않는다
+data/
+exports/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 편집기 / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
